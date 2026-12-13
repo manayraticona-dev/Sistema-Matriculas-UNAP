@@ -2,6 +2,11 @@
 
 Aplicación web de 3 capas para registrar estudiantes, cursos y matrículas.
 
+**Página en vivo:** https://sistema-matriculas-web.vercel.app
+(Demostración sin inicio de sesión: usa solo datos de prueba.)
+
+Publicada con Vercel (frontend y API) y TiDB Cloud (base de datos).
+
 **Autor:** Marc Anthony Nayra Ticona
 **Curso:** Desarrollo Basado en Plataformas, Ingeniería de Sistemas, UNA Puno
 
