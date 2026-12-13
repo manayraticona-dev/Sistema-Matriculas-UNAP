@@ -22,5 +22,6 @@ app.use((error, req, res, next) => {
   console.error(error);
   res.status(500).json({ mensaje: 'Error interno del servidor' });
 });
-app.listen(process.env.PORT, () => console.log(`API en 
-http://localhost:${process.env.PORT}`));
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`API en http://localhost:${PORT}`));
+module.exports = app; // Vercel usa la app exportada

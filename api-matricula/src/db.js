@@ -9,5 +9,7 @@ database: process.env.DB_NAME,
 waitForConnections: true,
 connectionLimit: 10,
 decimalNumbers: true,
+// Las bases en internet (TiDB Cloud) exigen conexión cifrada
+ssl: process.env.DB_SSL === 'true' ? { minVersion: 'TLSv1.2', rejectUnauthorized: true } : undefined,
 });
 module.exports = pool;
